@@ -1,0 +1,23 @@
+# Backend
+group-cart-backend/target/
+*.class
+*.jar
+*.log
+
+# Frontend
+group-cart-frontend/node_modules/
+group-cart-frontend/dist/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local
